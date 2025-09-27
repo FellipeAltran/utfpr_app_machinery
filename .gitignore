@@ -1,0 +1,49 @@
+# Arquivos e pastas do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de log
+*.log
+
+# Arquivos e pastas gerados pelo Dart e Pub
+.packages
+.pub-cache/
+.dart_tool/
+build/
+pubspec.lock
+
+# Arquivos gerados pelo Flutter (geralmente em tempo de compilação)
+.flutter-plugins
+.flutter-plugins-dependencies
+lib/generated_plugin_registrant.dart
+
+# Configurações de IDEs
+.idea/
+.vscode/
+*.iml
+*.iws
+
+# Arquivos específicos do Android
+android/local.properties
+android/app/src/main/assets/flutter_assets/
+android/*.jks
+android/key.properties
+
+# Arquivos específicos do iOS
+ios/Pods/
+ios/Podfile.lock
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Generated.xcconfig
+ios/Runner/GeneratedPluginRegistrant.*
+
+# Arquivos específicos do macOS
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Flutter/ephemeral/
+
+linux/flutter/ephemeral/
+
+windows/flutter/ephemeral/
+
+coverage/
